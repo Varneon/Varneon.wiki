@@ -1,7 +1,21 @@
 <details><summary>
 
+### `When will the Udon Vehicles Island be available for Quest?`</summary>
+
+> It never will.
+>
+> While Quest is a fantastic and affordable entry level standalone headset, its hardware unfortunately isn't capable of handling the performance impact of the assets nearing triple A level quality which are present in the Udon Vehicles PC Island which is meant to be the most realistic driving experience I can possibly provide. PC Island should be treated as an upgrade from Quest.
+>
+> Information about an alternative Quest compatible open world driving experience will be shared with the public when I have reached acceptable performance levels in internal testing and I'm confident that the custom development solutions will be able to reliably assist with the generation, modification and optimization of said world.
+
+</details>
+
+<details><summary>
+
 ### `I can't use my fullbody when driving the Udon Vehicles.`</summary>
 
+> Stations have always been problematic in VRChat and they may brake suddenly without a warning, but there are couple methods that may possibly help.
+>
 > This article has a section called "Basic Troubleshooting", scroll down to it to find out instructions on how to use fullbody with the vehicles: https://ask.vrchat.com/t/varneons-udon-vehicles-docks-time-trial-pc-quest/7650.
 
 </details>
@@ -11,14 +25,6 @@
 ### `Can you add <X> car to the driving world?`</summary>
 
 > Unfortunately I am unable to add real branded vehicles into my driving worlds. I work with brand safe game-ready 3D models that I purchase from other talented 3D artists, which helps me ensure that the driving worlds will not be subject to possible copyright claims or lawsuits in the future or an issue regarding possible brand partnership in the future.
-
-</details>
-
-<details><summary>
-
-### `When will the Udon Vehicles Island be available for Quest?`</summary>
-
-> While Quest is a fantastic and affordable entry level standalone headset, its hardware unfortunately isn't capable of handling the performance impact of the assets nearing triple A level quality which are present in the Udon Vehicles PC Island which is meant to be the most realistic driving experience I can possibly provide. PC Island should be treated as an upgrade from Quest.
 
 </details>
 
@@ -36,6 +42,6 @@
 
 ### `Can I acquire the driver avatar assets from somewhere?`</summary>
 
-> The driver avatar is a paid asset that has been customized for use in VRChat and I don't have the rights to redistribute the source assets.
+> The driver avatar is a paid asset which has been customized for use in VRChat and I don't have the rights to redistribute the source assets.
 
 </details>
