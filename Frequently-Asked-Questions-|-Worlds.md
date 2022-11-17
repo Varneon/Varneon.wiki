@@ -24,7 +24,9 @@
 
 ### `Can you add <X> car to the driving world?`</summary>
 
-> Unfortunately I am unable to add real branded vehicles into my driving worlds. I work with brand safe game-ready 3D models that I purchase from other talented 3D artists, which helps me ensure that the driving worlds will not be subject to possible copyright claims or lawsuits in the future or an issue regarding possible brand partnership in the future.
+> Unfortunately I am unable to add real branded vehicles into my driving worlds.
+>
+> I work with brand safe game-ready 3D models that I purchase from other talented 3D artists, which helps me ensure that the driving worlds will not be subject to possible copyright claims or lawsuits in the future or an issue regarding possible brand partnership in the future.
 
 </details>
 
@@ -42,6 +44,8 @@
 
 ### `Can I acquire the driver avatar assets from somewhere?`</summary>
 
+> No.
+>
 > The driver avatar is a paid asset which has been customized for use in VRChat and I don't have the rights to redistribute the source assets.
 
 </details>
