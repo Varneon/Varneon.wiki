@@ -22,6 +22,20 @@
 
 <details><summary>
 
+### `Is the vehicle prefab released yet?`</summary>
+
+> Not yet.
+>
+> 2022 has introduced a large number of changes that affect prefab distribution *(primarily UdonSharp 1.x and VCC/VPM)*, and I've had to rewrite the entire codebase from scratch again while making it compatible and a part of my new prefab ecosystem, [VUdon](https://github.com/Varneon/VUdon).
+>
+> Unfortunately I'm unable to provide any ETAs anymore due to factors beyond my control.
+>
+> I recommend keeping an eye on the VUdon repository's [package table](https://github.com/Varneon/VUdon#vudon) to see when new packages get released.
+
+</details>
+
+<details><summary>
+
 ### `Can you add <X> car to the driving world?`</summary>
 
 > Unfortunately I am unable to add real branded vehicles into my driving worlds.
