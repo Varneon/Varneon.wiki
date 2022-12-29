@@ -21,3 +21,11 @@
 > After joining on Patreon, the payments will be processed for the first time on the 1st of the following month. Processing the data takes place during the following 3-5 days, after which relevant VRChat worlds will be updated with the applicable supporters presented (given that you have submitted accurate information on the Google Form linked in the Patreon welcome notes). 
 
 </details>
+
+<details><summary>
+
+### `Could you put my name on a specific spot on the supporter wall?`</summary>
+
+> The order of the displayed names cannot be modified due to the management of the displayed supporter data being automated.
+
+</details>
