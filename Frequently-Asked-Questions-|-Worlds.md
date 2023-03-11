@@ -1,5 +1,13 @@
 <details><summary>
 
+### `Where can I find your VRChat worlds?`</summary>
+
+> https://vrchat.com/home/search/Varneon
+
+</details>
+
+<details><summary>
+
 ### `When will the Udon Vehicles Island be available for Quest?`</summary>
 
 > It never will.
@@ -7,6 +15,16 @@
 > While Quest is a fantastic and affordable entry level standalone headset, its hardware unfortunately isn't capable of handling the performance impact of the assets nearing triple A level quality which are present in the Udon Vehicles PC Island which is meant to be the most realistic driving experience I can possibly provide. PC Island should be treated as an upgrade from Quest.
 >
 > Information about an alternative Quest compatible open world driving experience will be shared with the public when I have reached acceptable performance levels in internal testing and I'm confident that the custom development solutions will be able to reliably assist with the generation, modification and optimization of said world.
+
+</details>
+
+<details><summary>
+
+### `Do you have plans to expand the Time Trial world?`</summary>
+
+> No.
+>
+> There is a large open world driving experience in development for Quest, but details about the project cannot be publicly shared at this time.
 
 </details>
 
