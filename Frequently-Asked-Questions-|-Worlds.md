@@ -38,6 +38,21 @@
 
 </details>
 
+
+<details><summary>
+
+### `When will the trucks be available for the public?`</summary>
+
+> When I have the time and resources to make a dedicated transportation driving world which revolves around trucks, buses and vans.
+>
+> Trucks are currently used as a reference point during development to confirm the reliability and accuracy of physics as well as test the capabilities of the framework used to create the vehicles, but they are not stable enough for public use yet, nor are they physically compatible with existing in the same world as lighter passenger cars.
+>
+> Future plans include to provide early access to trucks and buses in the existing driving worlds for Patreon supporters when I have more resources to allocate to making it happen.
+>
+> https://twitter.com/Varneon/status/1638551405005766657
+
+</details>
+
 <details><summary>
 
 ### `Is the vehicle prefab released yet?`</summary>
