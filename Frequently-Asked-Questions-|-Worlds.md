@@ -1,5 +1,13 @@
 <details><summary>
 
+### `When will the desert driving world be released?`</summary>
+
+> When VRChat gives me enough time to fix everything that the previous update has broken at the time.
+
+</details>
+
+<details><summary>
+
 ### `Where can I find your VRChat worlds?`</summary>
 
 > https://vrchat.com/home/search/Varneon
@@ -38,32 +46,11 @@
 
 </details>
 
-
-<details><summary>
-
-### `When will the trucks be available for the public?`</summary>
-
-> When I have the time and resources to make a dedicated transportation driving world which revolves around trucks, buses and vans.
->
-> Trucks are currently used as a reference point during development to confirm the reliability and accuracy of physics as well as test the capabilities of the framework used to create the vehicles, but they are not stable enough for public use yet, nor are they physically compatible with existing in the same world as lighter passenger cars.
->
-> Future plans include to provide early access to trucks and buses in the existing driving worlds for Patreon supporters when I have more resources to allocate to making it happen.
->
-> https://twitter.com/Varneon/status/1638551405005766657
-
-</details>
-
 <details><summary>
 
 ### `Is the vehicle prefab released yet?`</summary>
 
-> Not yet.
->
-> 2022 has introduced a large number of changes that affect prefab distribution *(primarily UdonSharp 1.x and VCC/VPM)*, and I've had to rewrite the entire codebase from scratch again while making it compatible and a part of my new prefab ecosystem, [VUdon](https://github.com/Varneon/VUdon).
->
-> Unfortunately I'm unable to provide any ETAs anymore due to factors beyond my control.
->
-> I recommend keeping an eye on the VUdon repository's [package table](https://github.com/Varneon/VUdon#vudon) to see when new packages get released.
+> No, I'm unable to provide any ETAs due to factors beyond my control.
 
 </details>
 
@@ -71,9 +58,7 @@
 
 ### `Can you add <X> car to the driving world?`</summary>
 
-> Unfortunately I am unable to add real branded vehicles into my driving worlds.
->
-> I work with brand safe game-ready 3D models that I purchase from other talented 3D artists, which helps me ensure that the driving worlds will not be subject to possible copyright claims or lawsuits in the future or an issue regarding possible brand partnership in the future.
+> I am unable to add real branded vehicles into my driving worlds.
 
 </details>
 
@@ -81,9 +66,7 @@
 
 ### `Someone is harassing another user in your worlds.`</summary>
 
-> Unfortunately I'm unable to help with other problematic users on the VRChat platform.
->
-> If a user on the platform is problematic and/or is found to be breaking the VRChat terms of service, the appropriate action is to submit a new Moderation Report ticket at https://help.vrchat.com/hc/en-us/requests/new
+> https://help.vrchat.com/hc/en-us/requests/new
 
 </details>
 
@@ -92,7 +75,5 @@
 ### `Can I acquire the driver avatar assets from somewhere?`</summary>
 
 > No.
->
-> The driver avatar is a paid asset which has been customized for use in VRChat and I don't have the rights to redistribute the source assets.
 
 </details>
